@@ -1,6 +1,6 @@
 [build]
   command = "echo done"
-  publish = "."
+  publish = "dist"
 
 [[redirects]]
   from = "/*"
